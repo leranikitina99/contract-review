@@ -1,0 +1,1 @@
+{"endpoint": "/debts", "method": "POST", "path": {}, "query": {}, "body": {"clientId": "uuid", "amount": "сумма"}, "responses": {"201": "долг создан"}}
